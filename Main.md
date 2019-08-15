@@ -1,6 +1,6 @@
 Welcome to the Smartym-Pro Page!
 
-#Here is short descriptoin of company services:
+# Here is short descriptoin of company services:
 
 [Mobile Application Development](https://smartym.pro/mobile-app-development/)
 * iOS
