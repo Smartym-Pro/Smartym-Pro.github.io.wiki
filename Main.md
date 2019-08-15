@@ -12,11 +12,11 @@ Here is short descriptoin of company services:
 *  Vue
 
 [Blockchain Development](https://smartym.pro/services/blockchain-development-services/)
-Private blockains:
-* Hyperledger
-* Corda
-Public blockains:
-* Ethereum
-* EOS
+* Private blockains:
+** Hyperledger
+** Corda
+*Public blockains:
+** Ethereum
+** EOS
 
 
