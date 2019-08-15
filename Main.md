@@ -13,10 +13,10 @@ Welcome to the Smartym-Pro Page!
 *  Vue
 
 [Blockchain Development](https://smartym.pro/services/blockchain-development-services/)
-## Private blockains:
+### Private blockains:
 * Hyperledger
 * Corda
-## Public blockains:
+### Public blockains:
 * Ethereum
 * EOS
 
